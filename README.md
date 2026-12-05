@@ -1,5 +1,5 @@
 # EX. No.3.1. CREATE 3D MODEL FROM ORTHOGRAPHIC PROJECTION
-## DATE:
+## DATE: 2-11-2026
 
 ## AIM:
 To create a 3D model from the given isometric drawing using fusion 360 tool. 
