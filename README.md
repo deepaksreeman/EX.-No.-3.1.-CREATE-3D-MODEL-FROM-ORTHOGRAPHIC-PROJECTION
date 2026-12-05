@@ -2,7 +2,7 @@
 ## DATE:
 
 ## AIM:
-To create a 3D model from given orthographic projection.
+To create a 3D model from the given isometric drawing using fusion 360 tool. 
 
 ## REQUIREMENTS:
 1. Autodesk fusion 360
@@ -11,36 +11,80 @@ To create a 3D model from given orthographic projection.
 4. 2.5 Mbps or faster download; 500 Kbps or faster upload 
 
 ## PROCEDURE:
-1.	Open new file and then select sketch icon.
-2.	Select the plane for sketching. 
-3.	Use sketching features (line, circle, arc, rectangle, polygon, etc.,) to draw the given sketch.
+STEP1.
+- Open Autodesk Fusion 360 and create a New Part Design.
+- Set the document units to millimetres (mm).
+- Select Create Sketch and choose the Top (XY) plane.
+<img width="632" height="482" alt="image" src="https://github.com/user-attachments/assets/fa2474cb-29b4-46a9-9a69-50da48ade4b5" />
 
-![image](https://user-images.githubusercontent.com/113594316/198551199-8d9b7f6c-6ea7-4d59-8e8c-173f2b5e088f.png)
+STEP2.
+- Select Create > Line from the dropdown menu.
+- Draw a horizontal line of 52 mm from left to right.
+- From its endpoint draw a vertical line of 40 mm upwards.
+- Draw another horizontal line of 52 mm towards the left.
 
-4.	Use sketch modifying features (cut, trim, mirror, move, etc.,) to edit the sketch.
+STEP3.
+- Draw a vertical line of 11 mm downwards from the endpoint.
+- Draw a horizontal line of 41 mm towards the right.
+- From its endpoint draw a vertical line of 18 mm downwards.
+- Continue with a horizontal line of 41 mm towards the left.
 
-![image](https://user-images.githubusercontent.com/113594316/198551220-c7aa6694-4427-48e2-9d91-cd7e9615d651.png)
+STEP4.
+- Draw the final vertical line of 11 mm downwards.
+- Make sure the polygon profile is properly connected.
+- Click Finish Sketch to complete the drawing.
 
-5.	Use inspect feature to measure the dimensions of sketch.
+STEP5.
+- Select Create > Extrude from the toolbar.
+- Select the polygon profile that was created.
+- Extrude the profile to a distance of 32 mm and click OK.
+<img width="928" height="583" alt="image" src="https://github.com/user-attachments/assets/85e8ad15-87cf-46fe-b9dd-b9ed0ced3cc5" />
 
-![image](https://user-images.githubusercontent.com/113594316/198551270-45875855-43a7-4471-af35-bd10cd9dd153.png)
+STEP6.
+- Select the bottom rectangular profile of the model.
+- Alternatively, choose the Right-side view using the ViewCube.
+- Click Create Sketch to start a new sketch on the selected face.
 
-6.	After finishing the sketch use finish sketch option to finalize the sketch.
+STEP7.
+- Find the centroid of the rectangular profile by hovering over its sides.
+- Select Create > Circle > Center Diameter Circle.
+- Draw a circle of diameter 18 mm at the centroid.
+- Click Finish Sketch to complete the circle.
 
-![image](https://user-images.githubusercontent.com/113594316/198551309-8d7ac6c8-6740-479f-8186-195c89823fda.png)
+STEP8.
+- Select Create > Extrude and choose the newly created circular profile.
+- Extrude the circle downwards, away from the main profile.
+- Set the extrusion distance to 32 mm and click OK.
+<img width="955" height="736" alt="image" src="https://github.com/user-attachments/assets/68a04181-4212-41e5-8e55-60163819863d" />
 
-7.	Use extrude option to convert 3D model from sketch
+STEP9.
+- Select the Front view using the ViewCube.
+- Select the rectangular portion of the initially created polygon profile.
+- Click Create Sketch to start drawing on that surface.
 
-![image](https://user-images.githubusercontent.com/113594316/198551340-fe1f3b48-df79-44ef-a4ae-ff1cd22503ea.png)
+STEP10.
+- Select Create > Circle > Center Diameter Circle.
+- Draw a circle of diameter 16 mm inside the rectangular portion.
+- Use Sketch Dimension to set the distance between the circle centre and the right side as 36 mm.
+- Click Finish Sketch to complete the drawing.
 
-8.	After finishing the model convert to drawing sheet per  ISO standard.
+STEP11.
+- Select Create > Extrude and choose the newly created circular profile.
+- Set the extrusion distance to -30 mm.
+- Change the operation to Cut and click OK.
+- Select Modify > Fillet and round the four required edges with a radius of 16 mm.
+<img width="1047" height="602" alt="image" src="https://github.com/user-attachments/assets/d9cdf1d3-701a-47a1-bb2f-550c9db165b8" />
+<img width="1167" height="625" alt="image" src="https://github.com/user-attachments/assets/72014a11-5ad2-44b9-9a59-38bea6d9b6ea" />
 
-![image](https://user-images.githubusercontent.com/113594316/198551370-54509915-ec69-4862-9c17-156d61a83b11.png)
-
-## INPUT:
-![image](https://user-images.githubusercontent.com/113594316/198551872-276f8b80-bea8-4d4a-b2e8-bfdcd1e9d3cc.png)
+STEP 12.
+- Select Design > Drawing > From Design to generate the engineering drawing.
+- Choose the required drawing standard, sheet size and orientation, then place the base and projected views.
+- Add the isometric view and required dimensions including 52 mm, 40 mm, 36 mm, 32 mm, 18 mm, 11 mm, Ø16 mm, Ø18 mm and R16.
+- Save the completed drawing.
 
 ## OUTPUT:
+<img width="838" height="623" alt="image" src="https://github.com/user-attachments/assets/ecf5f1b3-3e9e-481b-8772-49ee0584b0f9" />
+<img width="1271" height="825" alt="image" src="https://github.com/user-attachments/assets/51b81199-0ec5-495a-b92d-ae431cb1bac7" />
 
 ## RESULT:
 Thus, 3D model is created from orthographic projection.
